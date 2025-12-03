@@ -1,0 +1,11 @@
+Flask==3.0.0
+celery==5.3.6
+requests==2.31.0
+urllib3==2.1.0
+python-dotenv==1.0.1
+
+# If you're using Redis instead of RabbitMQ:
+# redis==5.0.1
+
+# If you want background scheduling (optional):
+# eventlet==0.33.3
